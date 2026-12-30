@@ -1,7 +1,7 @@
 // Güncelleme denetimi. Web: yayındaki surum.json. Masaüstü: electron-updater (electron/main.cjs). Taşınabilir ve tek dosya: indirme sayfası.
 /* global __SURUM__ */
 export const VERSION = __SURUM__;
-const SITE = 'https://zulalalp.github.io/papatya-sokagi/', PAGE = 'https://github.com/Zulalalp/papatya-sokagi/releases/latest', app = window.papatyaMasaustu;
+const SITE = 'https://koalakeen2.github.io/papatya-sokagi/', PAGE = 'https://github.com/koalakeen2/papatya-sokagi/releases/latest', app = window.papatyaMasaustu;
 export const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
 const web = location.protocol.startsWith('http');
 async function remote() { const r = await fetch((web ? new URL('surum.json', location.href.split(/[?#]/)[0]) : SITE + 'surum.json') + '?t=' + Date.now(), { cache: 'no-store' }); return r.ok ? r.json() : null; }

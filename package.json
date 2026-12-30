@@ -3,11 +3,11 @@
   "productName": "Papatya Sokagi Cicekcisi",
   "version": "1.1.1",
   "description": "Vintage bir çiçekçi dükkanında 3456 çiçeği düzenlediğin cozy 3D oyun",
-  "author": "Zulalalp",
+  "author": "koalakeen2",
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/Zulalalp/papatya-sokagi.git"
+    "url": "https://github.com/koalakeen2/papatya-sokagi.git"
   },
   "type": "module",
   "main": "electron/main.cjs",
@@ -20,7 +20,7 @@
     "dist": "vite build && electron-builder --publish never"
   },
   "build": {
-    "appId": "io.github.zulalalp.papatyasokagi",
+    "appId": "io.github.koalakeen2.papatyasokagi",
     "artifactName": "PapatyaSokagi-${os}-${arch}.${ext}",
     "files": [
       "dist/**",
@@ -64,7 +64,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "Zulalalp",
+        "owner": "koalakeen2",
         "repo": "papatya-sokagi"
       }
     ]
